@@ -1,4 +1,4 @@
-class User < ApplicationRecord
+class User < CcdmsRecord
   has_many :user_tags
   has_many :user_permissions
   has_many :client_apps, through: :user_permissions

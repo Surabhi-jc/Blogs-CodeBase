@@ -5,7 +5,6 @@ Rails.application.routes.draw do
   # Define your application modules per the DSL in https://guides.rubyonrails.org/routing.html
 
   mount SsoClient::Engine, at: '/sso_client', as: 'sso_client'
-  mount Saral::Locatable::Engine => "/saral-locatable", :as => 'saral_locatable'
   mount Sidekiq::Web => "/sidekiq"
 
   #noinspection RailsParamDefResolve

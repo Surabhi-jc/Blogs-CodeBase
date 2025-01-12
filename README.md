@@ -1,6 +1,6 @@
 # HOLA! React with Ruby Jumpstart
 
-Ruby version: `3.2.0`
+Ruby version: `3.2.6`
 
 Rails version: `7.0.6`
 
