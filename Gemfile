@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "3.2.6"
+ruby "3.2.1"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 7.0.6"
@@ -73,11 +73,9 @@ group :test do
   gem "selenium-webdriver"
   gem "webdrivers"
 end
-
-gem 'saral-locatable', git: "https://github.com/jarvisconsulting/saral-locatable.git", tag: 'v2.1.1'
-gem 'sso_client', git: 'https://github.com/jarvisconsulting/sso_client.git', branch: "dual_db_client"
 gem 'listen'
 gem 'sidekiq'
 gem 'sidekiq-cron'
 gem 'dotenv-rails'
 gem 'acts_as_paranoid'
+gem 'concurrent-ruby', '1.3.4'

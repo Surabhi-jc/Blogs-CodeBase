@@ -4,7 +4,6 @@ Rails.application.routes.draw do
   root "home#index"
   # Define your application modules per the DSL in https://guides.rubyonrails.org/routing.html
 
-  mount SsoClient::Engine, at: '/sso_client', as: 'sso_client'
   mount Sidekiq::Web => "/sidekiq"
 
   #noinspection RailsParamDefResolve

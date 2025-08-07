@@ -1,2 +1,0 @@
-class ClientApp < CcdmsRecord
-end

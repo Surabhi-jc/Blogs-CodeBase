@@ -6,7 +6,7 @@ const HomeComponent = () => {
     return (
         <>
             <div className='hello'>
-                Hi there!
+                Hi there!!!!
             </div>
             <div>
                 Find me here: app/javascript/app/modules/home/home.component.jsx
